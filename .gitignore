@@ -1,0 +1,14 @@
+# Node
+frontend/node_modules
+frontend/dist
+
+# Python
+backend/venv
+*.pyc
+__pycache__/
+backend/storage/*.db
+database/*.db
+.env
+
+# VS Code
+.vscode/
